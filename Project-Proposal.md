@@ -5,7 +5,11 @@ Team Members: Simon Park; Spencer Reynolds; Shadmn Minir; Jiyoon Chung; Arman Bh
 
 Data Set: Briefly describe data set that you are going to use. You should have access to this data set, rather than promising to collect data.
 
+Flickr, one of the world's largest photography social media sites, hosts several billion images posted by photo enthusiasts. These images are viewed, commented upon, and favorited by fellow photographers and image critics. We intend to use Flickr's publicly available API to collect images, along with metadata and additional information including number of views, number of favorites, written user comments, and both user-created and machine-generated tags. We have already begun building a scraper that is capable of easily collecting and storing this information in JSON format.
 
+Images must be queried via search with tags, and as of January 28th, 2020, there are 373,506 images that are tagged with the word "restaurant", and several thousand more that are tagged with similar words, including "Cafe", "Bar", "Bakery", "Food", "Dinner" and more. We will begin by extracting as many of these images as possible, and supplementing with other key words.
+
+The key to using this data set over others is the additional information - specifically the comments, views, and likes/favorites - which will give us additional information to feed our ML algorithm. We can potentially do NLP on the comments, use likes for collaborative filtering, and more. 
 
 Project Idea: Describe what you want to achieve. What Machine Learning tools are you going to use? How is the data set going to help you answer your question?
 
